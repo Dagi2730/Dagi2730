@@ -1,17 +1,17 @@
 # Hi there, I'm Dagmawit 👋
 
-🎓 Software Engineering Student | 💻 Web Developer | 📊 Data Science Explorer
+🎓 Software Engineer | AI Agent Specialist | Automation & Operations
 
-I’m passionate about **web development** and currently expanding into **data science**.  
-I enjoy turning ideas into practical applications—whether it’s a website, a dashboard, or a predictive model.  
+Passionate about building production-ready applications, data pipelines, and AI-integrated systems. I focus on writing robust code, rigorous edge-case testing, and verifying AI outputs rather than trusting tools blindly.
+
 Always learning, always building 🚀
 
 ---
 
 ## 🛠️ Tech Stack
-- **Web**: HTML, CSS, JavaScript, React, Vue, Laravel, Node.js  
-- **Data Science**: Python, Pandas, NumPy, Matplotlib, Scikit-learn  
-- **Tools**: Git, GitHub, VS Code, Streamlit  
+- **Web & Backend**: JavaScript, TypeScript, React, Vue, Laravel, Node.js, FastAPI  
+- **AI & Data**: Python, LangChain, RAG, PyTorch, Scikit-learn, Pandas, NumPy, Streamlit  
+- **Tools & Ops**: Git, GitHub, Docker, Postman, cPanel, Vercel, Render
 
 ---
 
